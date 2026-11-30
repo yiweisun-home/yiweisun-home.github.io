@@ -6,6 +6,8 @@ classes: wide
 
 My research aims to understand how to draw credible conclusions from data under more realistic assumptions, with particular emphasis on extrapolation and external validity. I am interested in developing econometric methods to provide reliable empirical evidence for program evaluation and policy making.
 
+I am also part of [The Econometrics & Statistical Decision Theory Lab](https://cornelldecisions.github.io/) at Cornell. 
+
 ## Working Papers
 
 - **Sensitivity Analysis for Difference-in-Discontinuities Designs** \
